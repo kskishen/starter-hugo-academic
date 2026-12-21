@@ -40,3 +40,8 @@
   from = "/author/kishen-shastry/*"
   to = "/"
   status = 301
+
+[[redirects]]
+  from = "/uploads/shastry_jmp.pdf"
+  to = "/publication/informal-institutions-india/"
+  status = 301
